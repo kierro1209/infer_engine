@@ -1,0 +1,6 @@
+torch==2.6.0
+transformers==5.2.0
+safetensors
+numpy
+matplotlib
+pytest
