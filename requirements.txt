@@ -4,3 +4,4 @@ safetensors
 numpy
 matplotlib
 pytest
+datasets

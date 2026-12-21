@@ -1,0 +1,3 @@
+Building an Inference Engine From Scratch
+
+Inspired by Eason Huang (@GuyOnWifi) and Jason (@lensofjason), I wanted to learn inference and thought what better way to do learn than to write an inference engine from scratch. In addition to that, I wanted to get a better understanding on transformer architecture, so I'm implementing GPT from scratch following Andrej Karpathy's GPT videos. Hoewever, instead of using TinyShakespeare, I chose to stream smollm-corpus (cosmopedia-v2) which is ~2GB of data out of a personal desire for the output text to be a bit more generalizable.
